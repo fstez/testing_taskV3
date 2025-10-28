@@ -1,0 +1,8 @@
+register: 319ms
+login: 3ms
+add todo: 5ms
+activity: 4ms
+todo-sort:4ms
+onTehtud: 18ms
+tühista: 17ms
+kustuta: 18ms
